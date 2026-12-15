@@ -3,7 +3,7 @@ session_start();
 error_reporting(0);
 date_default_timezone_set("Asia/Jakarta");
 if(!isset($_SESSION['user'])){
-  header("location: ../");
+header("location: ../");
 }
 
 $page = $_GET['page'];

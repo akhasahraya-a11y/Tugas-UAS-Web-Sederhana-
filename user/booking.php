@@ -28,8 +28,8 @@
             </div>
           </div>
           <div class="card-body">
-
-<table class="table table-striped table-bordered table-hover">
+<div class="table-responsive">
+<table class="table table-striped table-bordered table-hover text-nowrap">
   <tr><th>No</th><th>Layanan</th><th>Barber</th><th>Tanggal</th><th>Jam</th><th>Status</th><th>No Antrian</th></tr>
 <?php
 $idu=$_SESSION['id_user'];
@@ -62,7 +62,7 @@ if($a==0){
 
 ?>
 </table>
-
+</div>
           </div>
         </div>
       </div>

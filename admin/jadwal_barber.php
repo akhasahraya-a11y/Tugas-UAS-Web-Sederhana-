@@ -45,7 +45,7 @@ $hariIni=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'][date('w')];
           <div class="card-body">
 
 <div class="table-responsive">
-<table class="table table-striped table-bordered table-hover">
+<table class="table table-striped table-bordered table-hover text-nowrap">
 <?php
 
 if(empty($d)){

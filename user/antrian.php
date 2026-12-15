@@ -25,8 +25,8 @@
             <h3 class="card-title">Antrian Hari Ini</h3>
           </div>
           <div class="card-body">
-
-<table class="table table-striped table-bordered table-hover">
+<div class="table-responsive">
+<table class="table table-striped table-bordered table-hover text-nowrapp">
   <tr><th>No Antrian</th><th>Tanggal Antrian</th><th>Jam</th><th>Layanan</th><th>Barber</th><th>Status</th></tr>
 <?php
 
@@ -55,7 +55,7 @@ if($a==0){
 
 ?>
 </table>
-
+</div>
           </div>
         </div>
       </div>

@@ -28,7 +28,7 @@
             </div>
           </div>
           <div class="card-body">
-
+<div class="table-responsive">
 <table class="table table-striped table-bordered table-hover">
   <tr><th>No</th><th>Nama Barber</th><th>No. HP</th><th>Status</th><th>Opsi</th></tr>
 <?php
@@ -38,7 +38,7 @@ $data=$db->show("barber");
 $a=0;
 foreach ($data as $d) {
   $a++;
-     echo"<tr><td>$a</td><td>$d[nama_barber]</td><td>$d[no_hp]</td><td>$d[status]</td><td>
+    echo"<tr><td>$a</td><td>$d[nama_barber]</td><td>$d[no_hp]</td><td>$d[status]</td><td>
   <a href='./?page=jadwal-barber&id=$d[id_barber]' class='btn btn-info btn-sm'>Jadwal</a>
   <a href='./?page=tambah-barber&id=$d[id_barber]' class='btn btn-warning btn-sm'>Edit</a></td></tr>";
 }
@@ -51,6 +51,7 @@ if($a==0){
 
 ?>
 </table>
+</div>
 
           </div>
         </div>

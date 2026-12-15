@@ -28,7 +28,7 @@
             </div>
           </div>
           <div class="card-body">
-
+<div class="table-responsive">
 <table class="table table-striped table-bordered table-hover">
   <tr><th>No</th><th>Nama Layanan</th><th>Deskripsi</th><th>Harga</th><th>Durasi</th><th>Status</th><th>Opsi</th></tr>
 <?php
@@ -54,7 +54,7 @@ if($a==0){
 ?>
 
 </table>
-
+</div>
           </div>
         </div>
       </div>
