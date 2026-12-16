@@ -35,7 +35,7 @@ $data=$db->sql("
   FROM antrean
   JOIN layanan ON antrean.id_layanan = layanan.id_layanan
   JOIN barber ON antrean.id_barber = barber.id_barber
-  JOIN booking ON antrean.id_booking = antrean.id_booking
+  JOIN booking ON antrean.id_booking = booking.id_booking
   WHERE antrean.tanggal_antrean = CURDATE()
   ORDER BY FIELD(antrean.status_antrean,'Dilayani','Menunggu','Selesai','Dibatalkan'), antrean.nomor_antrean ASC
 ");
@@ -43,7 +43,8 @@ $data=$db->sql("
 $a=0;
 foreach ($data as $d) {
   $a++;
-  echo"<tr><td>$d[nomor_antrean]</td><td>$d[tanggal_antrean]</td><td>$d[jam_mulai] - $d[jam_selesai]</td><td>$d[nama_layanan]</td><td>$d[nama_barber]</td><td>$d[status_antrean]</td></tr>";
+  $jam=substr($d['jam_mulai'],0,5)." - ".substr($d['jam_selesai'],0,5);
+  echo"<tr><td>$d[nomor_antrean]</td><td>$d[tanggal_antrean]</td><td>$jam</td><td>$d[nama_layanan]</td><td>$d[nama_barber]</td><td>$d[status_antrean]</td></tr>";
 }
 
 if($a==0){
