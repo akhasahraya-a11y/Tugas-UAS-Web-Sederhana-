@@ -26,7 +26,7 @@
           </div>
           <div class="card-body">
 <div class="table-responsive">
-<table class="table table-striped table-bordered table-hover text-nowrapp">
+<table class="table table-striped table-bordered table-hover text-nowrap">
   <tr><th>No Antrian</th><th>Tanggal Antrian</th><th>Jam</th><th>Layanan</th><th>Barber</th><th>Status</th></tr>
 <?php
 
