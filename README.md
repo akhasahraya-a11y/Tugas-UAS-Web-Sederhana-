@@ -1,5 +1,24 @@
-# Panduan Penggunaan Web Sistem Manajemen Barbershop Berbasis Web Menggunakan PHP Native dan MySQL
+# Sistem Manajemen Barbershop Berbasis Web
 
+Web untuk membantu pelanggan melihat antrian dan jadwal barber sebelum datang, serta memesan layanan (booking) secara online. Admin menyetujui booking, mengelola barber dan layanan, dan melayani antrean harian.
+
+## Fitur
+- **Pengguna:** daftar akun, lihat jadwal barber, lihat antrian hari ini, buat booking, pantau status booking dan nomor antrean.
+- **Admin:** kelola barber beserta jam kerja, kelola layanan, setujui atau tolak booking, kelola antrian (Panggil, Selesai, Batal).
+
+## Teknologi
+PHP native, MySQL (PDO), AdminLTE 4, Bootstrap 5.
+
+## Demo
+https://barbershop22.unaux.com
+
+## Cara menjalankan di komputer (XAMPP)
+1. Buat database kosong bernama `barbershop` di phpMyAdmin.
+2. Impor `barbershop.sql` (hanya struktur tabel, tanpa data).
+3. Sesuaikan koneksi database di `config.php`.
+4. Buka `http://localhost/barbershop`.
+
+## Panduan Penggunaan
 ## A. Admin
 
 1. Buka alamat web, isi email dan password admin, lalu klik **Masuk** untuk membuka Dashboard.
@@ -19,3 +38,6 @@
 5. Buka menu **Booking**, klik **Tambah Booking**, pilih layanan, barber, tanggal, dan jam mulai, lalu klik **Booking**. Bila muncul pesan merah (barber libur, jam bertabrakan, atau di luar jam kerja), ganti pilihannya.
 6. Pantau status di menu **Booking**: Menunggu Konfirmasi, Dikonfirmasi (nomor antrean muncul di kolom No Antrian), atau Ditolak (buat booking baru di jam lain).
 7. Setelah selesai, klik ikon profil di kanan atas, lalu **Logout** untuk keluar.
+
+## Pembuat
+Sultan Akasah Raya
